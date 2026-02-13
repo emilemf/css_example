@@ -1,0 +1,44 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.portfolio-section{
+text-align: center;
+background-color: #dfdfdf;
+padding: 50px;
+
+}
+h2{
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+p{
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.portfolio-item{
+float: left;
+width: calc((100% - 10px )/3);
+background-color: aqua;
+margin-right: 5px;
+margin-top: 10px;
+
+}
+
+.last-section{
+    margin: 0px;
+    margin-top: 10px;
+}
+img {
+
+    width: 100%;
+    display: block;
+}
+
+.clearfix{
+    clear: both;
+}
