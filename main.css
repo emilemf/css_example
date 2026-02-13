@@ -23,7 +23,6 @@ p{
 .portfolio-item{
 float: left;
 width: calc((100% - 10px )/3);
-background-color: aqua;
 margin-right: 5px;
 margin-top: 10px;
 
@@ -38,6 +37,13 @@ img {
     width: 100%;
     display: block;
 }
+
+.content{
+    background-color: white;
+    padding: 30px
+}
+
+
 
 .clearfix{
     clear: both;
